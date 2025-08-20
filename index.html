@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Timer Game</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="left-container">
+            <div class="header">
+                <h1>Animal Memory</h1>
+                <input type="text" value="0" readonly class="timer-box">
+            </div>
+            <div class="box-name">
+                <input type="text" class="name-field" placeholder="Insert Your Name">
+            </div>
+            <div class="difficulty-selection">
+                <button class="button">Easy</button>
+                <button class="button">Normal</button>
+                <button class="button">Hard</button>
+                <button class="button">Expert</button>
+
+            </div>
+            <div class="para">
+                <h2 style="text-align: center; margin-bottom: 16px;">Welcome to Animal Memory, a memory game for your
+                    memory :D</h2>
+                <p style="text-align: center; margin-bottom: 16px;">You might be asking yourself how to play this game.
+                    Don't worry, that is why this paragraph is here.
+                </p>
+                <p style="text-align: center; margin-bottom: 16px;"> Please, insert your name so you can start the game.
+                    Once you start, the timer will start ticking.
+                </p>
+                <p style="text-align: center; margin-bottom: 16px;"> When you are done, it will stop the time position
+                    and the username will be printed to the table. ;)
+                </p>
+            </div>
+        </div>
+        <div id="gameBoard" class="game-board"></div>
+
+        <div class="right-container">
+            <div class="header-right">
+                <h2 style="text-align: center; margin-top: 10px;">Leaderboard</h2>
+            </div>
+            <div class="difficulty-selection-right">
+                <button class="button">Easy</button>
+                <button class="button">Normal</button>
+                <button class="button">Hard</button>
+                <button class="button">Expert</button>
+            </div>
+            <div class="leaderboard-table">
+                <table>
+                    <tr>
+                        <th>Position</th>
+                        <th>Name</th>
+                        <th>Time</th>
+                    </tr>
+                    <tr>
+                        <td>1.</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>2.</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>3.</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>4.</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>5.</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+
+
+</html>
