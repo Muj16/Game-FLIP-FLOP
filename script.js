@@ -5,9 +5,9 @@ const leftButtons = document.querySelectorAll('.difficulty-selection .button');
 const rightButtons = document.querySelectorAll('.difficulty-selection-right .button');
 const tableEl = document.querySelector('.leaderboard-table table');
 
-const IMAGE_BASE = 'images/animals/';
+const IMAGE_BASE = "./animals";
 const IMAGE_PREFIX = 'a';   // a1.jpg, a2.jpg, ...
-const IMAGE_EXT = '.jpg';
+const IMAGE_EXT = '.png';
 
 const Difficulty = {
     Easy: { cols: 4, rows: 4 },
