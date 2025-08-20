@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main-container {
+    display: flex;
+    height: 100vh;
+
+}
+
+.right-container {
+    flex: 1;
+}
+
+.left-container {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: lightgreen;
+}
+
+.header {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.timer-box {
+    text-align: center;
+    border: 1px solid grey;
+    border-radius: 10px;
+    width: 100px;
+    height: 30px;
+    font-size: 20px;
+    color: #888;
+}
+
+/* box of .input-name */
+.box-name {
+    width: 100%;
+    display: flex;
+    margin-left: 95px;
+
+}
+
+/* for input-name text */
+.name-field {
+    border-radius: 10px;
+    height: 30px;
+    font-size: 16px;
+    padding: 5px;
+    color: #888;
+    border: 1px solid #888;
+    font-weight: 500;
+}
+
+.difficulty-selection {
+    background-color: limegreen;
+    justify-content: space-around;
+    display: flex;
+    border-radius: 10px;
+    height: 50px;
+    width: 90%;
+    margin-top: 2.5px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.difficulty-selection .button {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: black;
+    background-color: limegreen;
+    border: 0;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+    padding: 10px 20px;
+    border: none;
+}
+
+/* animation */
+.difficulty-selection .button:hover {
+    background: green;
+    transform: scale(1.1);
+    box-shadow: limegreen;
+}
+
+.para {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* right side */
+.right-container {
+    background-color: coral;
+}
+
+.difficulty-selection-right {
+    display: flex;
+    justify-content: space-around;
+    color: black;
+    background-color: red;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 6px;
+}
+
+.difficulty-selection-right .button:hover {
+    background: #b30000;
+    transform: scale(1.1);
+    box-shadow: red;
+}
+
+.difficulty-selection-right .button {
+    background-color: red;
+    align-items: center;
+    font-size: 16px;
+    border: 0;
+    row-gap: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+}
+
+/* table */
+table {
+    margin-top: 10px;
+    margin-left: 15px;
+    border-collapse: collapse;
+    width: 400px;
+}
+
+th,
+td {
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    font-weight: bold;
+}
+
+th:nth-child(1) {
+    background: orange;
+}
+
+th:nth-child(2) {
+    background: dodgerblue;
+    color: white;
+}
+
+th:nth-child(3) {
+    background: mediumspringgreen;
+}
+
+td:nth-child(1) {
+    background: #f4a07a;
+    font-weight: bold;
+}
+
+td:nth-child(2) {
+    background: lightblue;
+}
+
+td:nth-child(3) {
+    background: mediumspringgreen;
+}
